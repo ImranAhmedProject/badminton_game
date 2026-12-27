@@ -1,0 +1,23 @@
+config_version=5
+
+[application]
+config/name="Badminton Pro 3D"
+run/main_scene="res://scenes/menus/main_menu.tscn"
+config/features=PackedStringArray("4.8")
+
+[autoload]
+InputManager="*res://scripts/core/input_manager.gd"
+SettingsManager="*res://scripts/core/settings_manager.gd"
+SceneManager="*res://scripts/core/scene_manager.gd"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
